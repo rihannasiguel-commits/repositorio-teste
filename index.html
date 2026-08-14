@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Gacha - Blog Oficial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">✨ Mundo Gacha ✨</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#posts">Postagens</a></li>
+                <li><a href="#ferramentas">Gerador de OCs</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner" id="home">
+        <h1>Bem-vindo ao universo Gacha!</h1>
+        <p>Dicas, histórias, tutoriais e ideias para os seus personagens favoritos.</p>
+    </section>
+
+    <main class="container">
+        
+        <section id="posts" class="blog-posts">
+            <h2>Últimas Postagens</h2>
+            
+            <article class="post">
+                <img src="https://picsum.photos/id/1025/600/300" alt="Imagem ilustrativa do post" class="post-img">
+                <div class="post-content">
+                    <span class="category">Dicas</span>
+                    <h3>Como criar OCs originais no Gacha Life</h3>
+                    <p>Cansado de criar personagens que parecem sempre iguais? Neste post, separamos as melhores combinações de cores e acessórios para destacar seus OCs!</p>
+                    <div class="post-footer">
+                        <button class="like-btn" onclick="toggleLike(this)">
+                            ❤️ <span class="like-count">12</span> Curtidas
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="post">
+                <img src="https://picsum.photos/id/1062/600/300" alt="Imagem ilustrativa do post" class="post-img">
+                <div class="post-content">
+                    <span class="category">Tutoriais</span>
+                    <h3>Ideias de Mini-Filmes para o seu Canal</h3>
+                    <p>Precisa de inspiração para o seu próximo vídeo? Confira 5 roteiros incríveis sobre amizade, mistério e romance que vão bombar no YouTube.</p>
+                    <div class="post-footer">
+                        <button class="like-btn" onclick="toggleLike(this)">
+                            ❤️ <span class="like-count">24</span> Curtidas
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <aside id="ferramentas" class="sidebar">
+            <div class="widget">
+                <h3>Inspiração Rápida 🎲</h3>
+                <p>Está sem ideias? Clique no botão abaixo para gerar um conceito de personagem aleatório!</p>
+                <button id="generator-btn" onclick="generateOC()">Gerar Ideia de OC</button>
+                <div id="oc-result" class="oc-box" style="display: none;">
+                    </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mundo Gacha Blog. Criado por um fã para fãs.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
